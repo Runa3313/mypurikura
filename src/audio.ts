@@ -81,7 +81,8 @@ export function unlockAudio() {
   } catch { ac = null; return; }
   if (!unlocked) { unlocked = true; void loadSoundManifest(); void startScene(scene); }
 }
-const live = () => (ac && unlocked && !S.muted && ac.state === 'running' ? ac : null);
+let forced: BaseAudioContext | null = null; // offline rendering (promo / tests)
+const live = (): AudioContext | null => (forced as AudioContext | null) ?? (ac && unlocked && !S.muted && ac.state === 'running' ? ac : null);
 
 let installed = false;
 /** Installs the gesture unlock, the global button “pi”, and background-tab pausing. */
@@ -539,7 +540,26 @@ export const nowPlaying = (): string | null => {
   return p.id === 'none' ? null : SONGS[p.id].title;
 };
 export const fileCredits = () => manifest?.credits ?? [];
+/** Dev tool: render a song + timed SFX cues offline (deterministic), e.g. for a promo video soundtrack. */
+async function renderOffline(seconds: number, song: Exclude<Scene, 'none'> | null, cues: [number, keyof typeof sfx, ...number[]][]) {
+  const sr = 48000, off = new OfflineAudioContext(2, Math.ceil(sr * seconds), sr);
+  const saved = { ac, master, bgmBus, duckNode, voiceBus, sfxBus, verbSend, delaySend, delay, noiseBuf, S };
+  ac = off as unknown as AudioContext; S = { ...DEFAULTS }; build(off as unknown as AudioContext); forced = off;
+  if (song) {
+    const sg = SONGS[song]; const out = off.createGain(); out.connect(duckNode); delay.delayTime.value = (60 / sg.bpm) * 0.75;
+    const spb = 60 / sg.bpm / 4; for (let st = 0, t = 0; t < seconds; st++, t += spb) playStep(off as unknown as AudioContext, sg, st % (sg.bars * 16), t, out);
+  }
+  const used = new Set<number>();
+  for (const [t, name, ...args] of cues) {
+    let q = Math.round((t * sr) / 128); while (used.has(q)) q++; used.add(q);
+    void off.suspend((q * 128) / sr).then(() => { (sfx[name] as (...a: number[]) => void)(...args); void off.resume(); });
+  }
+  const buf = await off.startRendering();
+  forced = null; ({ ac, master, bgmBus, duckNode, voiceBus, sfxBus, verbSend, delaySend, delay, noiseBuf, S } = saved);
+  return buf;
+}
+
 // dev-only hook for automated checks
 if (import.meta.env.DEV && typeof window !== 'undefined') {
-  (window as unknown as Record<string, unknown>).__mpAudio = { ctx: () => ac, master: () => master, players: () => players.map((p) => ({ id: p.id, dead: p.dead })), scene: () => scene, sfx, voice };
+  (window as unknown as Record<string, unknown>).__mpAudio = { ctx: () => ac, master: () => master, players: () => players.map((p) => ({ id: p.id, dead: p.dead })), scene: () => scene, sfx, voice, renderOffline };
 }

@@ -261,8 +261,8 @@ export function useSheetExport(sheet: SheetState | null) {
 export function Print({ sheet, image, onTake }: { sheet: SheetState; image: { url: string } | null; onTake: () => void }) {
   const [phase, setPhase] = useState<Phase>('prep');
   const L = getLayout(sheet.layout); const url = image?.url ?? null;
+  const calm = reducedMotion(); // “Reduce Motion” on: same print sequence, gentle reveal instead of slide + shake
   useEffect(() => {
-    if (reducedMotion()) { if (url) setPhase('done'); return; }
     if (phase === 'prep') { sfx.prepare(); const t = setTimeout(() => setPhase('start'), 1500); return () => clearTimeout(t); }
     if (phase === 'start' && url) { sfx.printing(1 + EJECT_MS / 1000 * 0.7); const t = setTimeout(() => { setPhase('eject'); sfx.eject(EJECT_MS / 1000 * 0.9); }, 1000); return () => clearTimeout(t); }
     if (phase === 'eject') { const t = setTimeout(() => { setPhase('done'); sfx.done(); }, EJECT_MS + 150); return () => clearTimeout(t); }
@@ -272,7 +272,7 @@ export function Print({ sheet, image, onTake }: { sheet: SheetState; image: { ur
     <Machine className="printscreen">
       {phase === 'done' && <Twinkles n={12} />}
       <h1 className="ptitle small"><Puff text={msg} v={phase === 'done' ? 'pink' : 'white'} /></h1>
-      <div className={`printer ${phase} ${phase === 'eject' ? 'shake' : ''}`}>
+      <div className={`printer ${phase} ${phase === 'eject' && !calm ? 'shake' : ''}`}>
         <div className="pm-body">
           <div className="pm-top"><span className={`led ${phase === 'prep' ? 'amber' : phase === 'done' ? 'green' : 'pink'}`} /><span className="pm-name">MY PURIKURA</span><span className="pm-vent" /></div>
           <div className="pm-slot"><i /></div>

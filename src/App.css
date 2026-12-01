@@ -584,3 +584,14 @@ body { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .rotate-hint span { font-size: 13px; }
 }
 @keyframes rotHint { 0%, 30% { transform: rotate(-90deg); } 60%, 100% { transform: rotate(0); } }
+
+/* ===================== v9: printing still plays with “Reduce Motion” on ===================== */
+/* phones with Reduce Motion / Remove animations used to skip straight to the printed sheet.
+   Keep the whole sequence, but the paper softly reveals out of the slot instead of sliding + shaking. */
+@media (prefers-reduced-motion: reduce) {
+  .printer.eject .p-paper { animation: ejectSoft 4400ms ease-out both !important; transform: none !important; }
+  .printer.eject .p-gloss { animation: none !important; opacity: 0; }
+  .printer.prep .led, .printer.start .led { animation: ledSoft 1.2s ease-in-out infinite !important; }
+}
+@keyframes ejectSoft { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes ledSoft { 50% { opacity: .35; } }
