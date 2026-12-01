@@ -1,0 +1,37 @@
+{
+  "name": "mypurikura",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "assets": "python3 scripts/gen_assets.py",
+    "deploy": "npm run build && wrangler deploy",
+    "cf:dev": "npm run build && wrangler dev"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/audiowide": "^5.3.0",
+    "@fontsource/coiny": "^5.3.0",
+    "@fontsource/fredoka": "^5.3.0",
+    "@fontsource/hachi-maru-pop": "^5.3.0",
+    "@fontsource/mochiy-pop-one": "^5.3.0",
+    "@fontsource/pacifico": "^5.3.0",
+    "@fontsource/rubik-bubbles": "^5.3.0",
+    "@fontsource/yusei-magic": "^5.3.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "wrangler": "^4.169.1"
+  }
+}

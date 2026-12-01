@@ -1,0 +1,6 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App';
+
+if (import.meta.env.DEV) void import('./devfonts');
+createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);

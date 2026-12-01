@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "_readme": "Optional overrides. Leave everything empty to use the original in-browser music, SFX and speech voice. To use a file: put it in this folder, add it below AND add a credits entry. Only use audio you are licensed to use commercially (see SOUND_CREDITS.md).",
+  "bgm": {
+    "lobby": null,
+    "camera": null,
+    "deco": null,
+    "print": null,
+    "finale": null
+  },
+  "voice": {},
+  "credits": [],
+  "_examples": {
+    "bgm": { "lobby": { "file": "bgm/lobby.mp3", "loopStart": 0.0, "loopEnd": 61.9, "gain": 0.9 } },
+    "voice": { "shot": [ { "file": "voice/kawaii_01.m4a", "text": "Kawaii〜♡" } ] },
+    "credits": [ { "title": "Track title", "artist": "Composer", "license": "e.g. CC BY 4.0 / site licence name", "url": "https://source-page", "use": "BGM · lobby", "file": "bgm/lobby.mp3" } ]
+  }
+}

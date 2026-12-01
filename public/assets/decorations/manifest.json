@@ -1,0 +1,1698 @@
+{
+ "version": 1,
+ "base": "assets/decorations/",
+ "categories": [
+  {
+   "id": "text",
+   "name": "TEXT",
+   "jp": "3Dもじ",
+   "icon": "t_love"
+  },
+  {
+   "id": "hearts",
+   "name": "HEART",
+   "jp": "ハート",
+   "icon": "puffyHeart"
+  },
+  {
+   "id": "gyaru",
+   "name": "GYARU",
+   "jp": "ギャル",
+   "icon": "leopardHeart"
+  },
+  {
+   "id": "angel",
+   "name": "ANGEL",
+   "jp": "エンジェル",
+   "icon": "angelWings"
+  },
+  {
+   "id": "sparkles",
+   "name": "SPARKLE",
+   "jp": "キラキラ",
+   "icon": "diamond"
+  },
+  {
+   "id": "frames",
+   "name": "FRAME",
+   "jp": "フレーム",
+   "icon": "f_pinkLace"
+  },
+  {
+   "id": "handwriting",
+   "name": "HANDWRITING",
+   "jp": "手書き",
+   "icon": "h_daisuki"
+  },
+  {
+   "id": "seasonal",
+   "name": "SEASONAL",
+   "jp": "イベント",
+   "icon": "giftBox"
+  }
+ ],
+ "assets": [
+  {
+   "id": "puffyHeart",
+   "cat": "hearts",
+   "name": "Puffy heart",
+   "file": "hearts/puffyHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "enamelHeart",
+   "cat": "hearts",
+   "name": "Enamel pin heart",
+   "file": "hearts/enamelHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "rhinestoneHeart",
+   "cat": "hearts",
+   "name": "Rhinestone heart",
+   "file": "hearts/rhinestoneHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "crystalHeart",
+   "cat": "hearts",
+   "name": "Crystal glass heart",
+   "file": "hearts/crystalHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "gemHeart",
+   "cat": "hearts",
+   "name": "Faceted gem heart",
+   "file": "hearts/gemHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "glitterHeart",
+   "cat": "hearts",
+   "name": "Glitter heart",
+   "file": "hearts/glitterHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "heartLock",
+   "cat": "hearts",
+   "name": "Heart padlock",
+   "file": "hearts/heartLock.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "loveLetter",
+   "cat": "hearts",
+   "name": "Love letter",
+   "file": "hearts/loveLetter.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.5681818181818181
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "twinHearts",
+   "cat": "hearts",
+   "name": "Twin hearts",
+   "file": "hearts/twinHearts.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "lips",
+   "cat": "gyaru",
+   "name": "Glossy lips",
+   "file": "gyaru/lips.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.45454545454545453
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "leopardHeart",
+   "cat": "gyaru",
+   "name": "Leopard heart",
+   "file": "gyaru/leopardHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "crown",
+   "cat": "gyaru",
+   "name": "Tiara crown",
+   "file": "gyaru/crown.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.6212121212121211
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "nail",
+   "cat": "gyaru",
+   "name": "Deco nail",
+   "file": "gyaru/nail.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "lipstick",
+   "cat": "gyaru",
+   "name": "Lipstick",
+   "file": "gyaru/lipstick.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "cherries",
+   "cat": "gyaru",
+   "name": "Glass cherries",
+   "file": "gyaru/cherries.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "decoPhone",
+   "cat": "gyaru",
+   "name": "Deco flip phone",
+   "file": "gyaru/decoPhone.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "satinBow",
+   "cat": "hearts",
+   "name": "Pink satin bow",
+   "file": "hearts/satinBow.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "blackBow",
+   "cat": "hearts",
+   "name": "Black satin bow",
+   "file": "hearts/blackBow.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "pearlBow",
+   "cat": "angel",
+   "name": "Baby bow with pearl",
+   "file": "angel/pearlBow.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "pearlStrand",
+   "cat": "angel",
+   "name": "Pearl strand",
+   "file": "angel/pearlStrand.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.45454545454545453
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "pearlHeart",
+   "cat": "angel",
+   "name": "Pearl heart",
+   "file": "angel/pearlHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "banner",
+   "cat": "hearts",
+   "name": "Satin banner",
+   "file": "hearts/banner.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.3787878787878788
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "angelWings",
+   "cat": "angel",
+   "name": "Angel wings",
+   "file": "angel/angelWings.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.46969696969696967
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "silverStar",
+   "cat": "sparkles",
+   "name": "Metallic silver star",
+   "file": "sparkles/silverStar.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "goldStar",
+   "cat": "sparkles",
+   "name": "Gold star",
+   "file": "sparkles/goldStar.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "holoStar",
+   "cat": "sparkles",
+   "name": "Holo puffy star",
+   "file": "sparkles/holoStar.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "sparkle",
+   "cat": "sparkles",
+   "name": "Kira sparkle",
+   "file": "sparkles/sparkle.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "shootingStar",
+   "cat": "sparkles",
+   "name": "Shooting star",
+   "file": "sparkles/shootingStar.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.6060606060606061
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "starTrio",
+   "cat": "sparkles",
+   "name": "Chrome star trio",
+   "file": "sparkles/starTrio.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "cloud",
+   "cat": "angel",
+   "name": "Puffy cloud",
+   "file": "angel/cloud.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.5151515151515151
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "rose",
+   "cat": "gyaru",
+   "name": "Glossy rose",
+   "file": "gyaru/rose.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "babyRose",
+   "cat": "gyaru",
+   "name": "Baby pink rose",
+   "file": "gyaru/babyRose.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "hibiscus",
+   "cat": "gyaru",
+   "name": "Hibiscus",
+   "file": "gyaru/hibiscus.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "sakura",
+   "cat": "angel",
+   "name": "Sakura",
+   "file": "angel/sakura.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "daisy",
+   "cat": "angel",
+   "name": "Gel daisy",
+   "file": "angel/daisy.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "teddy",
+   "cat": "angel",
+   "name": "Teddy bear",
+   "file": "angel/teddy.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "bunny",
+   "cat": "angel",
+   "name": "Bunny",
+   "file": "angel/bunny.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "kitty",
+   "cat": "angel",
+   "name": "Pink kitty",
+   "file": "angel/kitty.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "gummy",
+   "cat": "angel",
+   "name": "Gummy bear",
+   "file": "angel/gummy.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.6439393939393939
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "bffBadge",
+   "cat": "gyaru",
+   "name": "BFF pin",
+   "file": "gyaru/bffBadge.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "besties",
+   "cat": "gyaru",
+   "name": "Besties tag",
+   "file": "gyaru/besties.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "rings",
+   "cat": "gyaru",
+   "name": "Friendship rings",
+   "file": "gyaru/rings.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "cd",
+   "cat": "gyaru",
+   "name": "Holo CD",
+   "file": "gyaru/cd.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "butterfly",
+   "cat": "sparkles",
+   "name": "Glitter butterfly",
+   "file": "sparkles/butterfly.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "heartSunnies",
+   "cat": "gyaru",
+   "name": "Heart sunnies",
+   "file": "gyaru/heartSunnies.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.3787878787878788
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "lipGloss",
+   "cat": "gyaru",
+   "name": "Lip gloss",
+   "file": "gyaru/lipGloss.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "snapClip",
+   "cat": "gyaru",
+   "name": "Rhinestone snap clip",
+   "file": "gyaru/snapClip.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.3787878787878788
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "tamaEgg",
+   "cat": "gyaru",
+   "name": "Virtual pet egg",
+   "file": "gyaru/tamaEgg.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "dHeart",
+   "cat": "handwriting",
+   "name": "Doodle heart",
+   "file": "handwriting/dHeart.webp",
+   "kind": "handwriting",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "dStar",
+   "cat": "handwriting",
+   "name": "Doodle star",
+   "file": "handwriting/dStar.webp",
+   "kind": "handwriting",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "dCrown",
+   "cat": "handwriting",
+   "name": "Doodle crown",
+   "file": "handwriting/dCrown.webp",
+   "kind": "handwriting",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.5303030303030303
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "dKira",
+   "cat": "handwriting",
+   "name": "Kira-kira marks",
+   "file": "handwriting/dKira.webp",
+   "kind": "handwriting",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "dLove",
+   "cat": "handwriting",
+   "name": "LOVE scribble",
+   "file": "handwriting/dLove.webp",
+   "kind": "handwriting",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.3787878787878788
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "diamond",
+   "cat": "sparkles",
+   "name": "Brilliant diamond",
+   "file": "sparkles/diamond.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "heartNecklace",
+   "cat": "gyaru",
+   "name": "Heart necklace",
+   "file": "gyaru/heartNecklace.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "laceHeart",
+   "cat": "angel",
+   "name": "Lace doily heart",
+   "file": "angel/laceHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "giftBox",
+   "cat": "seasonal",
+   "name": "Present",
+   "file": "seasonal/giftBox.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "snowflake",
+   "cat": "seasonal",
+   "name": "Ice snowflake",
+   "file": "seasonal/snowflake.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "candyCane",
+   "cat": "seasonal",
+   "name": "Candy cane",
+   "file": "seasonal/candyCane.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "pumpkin",
+   "cat": "seasonal",
+   "name": "Cute pumpkin",
+   "file": "seasonal/pumpkin.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "cake",
+   "cat": "seasonal",
+   "name": "Strawberry cake",
+   "file": "seasonal/cake.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "balloonHeart",
+   "cat": "seasonal",
+   "name": "Heart balloon",
+   "file": "seasonal/balloonHeart.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "watermelon",
+   "cat": "seasonal",
+   "name": "Watermelon",
+   "file": "seasonal/watermelon.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.5303030303030303
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "chocoBox",
+   "cat": "seasonal",
+   "name": "Valentine chocolate",
+   "file": "seasonal/chocoBox.webp",
+   "kind": "sticker",
+   "w": 676,
+   "h": 676,
+   "unit": 512,
+   "box": [
+    0.7575757575757576,
+    0.7575757575757576
+   ],
+   "size": 0.16
+  },
+  {
+   "id": "t_love",
+   "cat": "text",
+   "name": "LOVE♡",
+   "file": "text/love.webp",
+   "kind": "text",
+   "w": 680,
+   "h": 288,
+   "unit": 680,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.4,
+   "tags": [
+    "puffy"
+   ]
+  },
+  {
+   "id": "t_cuties",
+   "cat": "text",
+   "name": "CUTIES",
+   "file": "text/cuties.webp",
+   "kind": "text",
+   "w": 683,
+   "h": 299,
+   "unit": 683,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.42,
+   "tags": [
+    "white3d"
+   ]
+  },
+  {
+   "id": "t_bestFriends",
+   "cat": "text",
+   "name": "BEST FRIENDS",
+   "file": "text/bestFriends.webp",
+   "kind": "text",
+   "w": 1125,
+   "h": 284,
+   "unit": 1125,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.42,
+   "tags": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "t_xoxo",
+   "cat": "text",
+   "name": "XOXO",
+   "file": "text/xoxo.webp",
+   "kind": "text",
+   "w": 566,
+   "h": 272,
+   "unit": 566,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "rhinestone"
+   ]
+  },
+  {
+   "id": "t_omg",
+   "cat": "text",
+   "name": "OMG!",
+   "file": "text/omg.webp",
+   "kind": "text",
+   "w": 739,
+   "h": 444,
+   "unit": 739,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "neon"
+   ]
+  },
+  {
+   "id": "t_sweetGirls",
+   "cat": "text",
+   "name": "SWEET GIRLS",
+   "file": "text/sweetGirls.webp",
+   "kind": "text",
+   "w": 1163,
+   "h": 285,
+   "unit": 1163,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.42,
+   "tags": [
+    "y2k"
+   ]
+  },
+  {
+   "id": "t_saikyoGal",
+   "cat": "text",
+   "name": "最強ギャル",
+   "file": "text/saikyoGal.webp",
+   "kind": "text",
+   "w": 890,
+   "h": 295,
+   "unit": 890,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.4,
+   "tags": [
+    "bubble"
+   ]
+  },
+  {
+   "id": "t_zuttomo",
+   "cat": "text",
+   "name": "ずっ友♡",
+   "file": "text/zuttomo.webp",
+   "kind": "text",
+   "w": 745,
+   "h": 298,
+   "unit": 745,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "puffy"
+   ]
+  },
+  {
+   "id": "t_kawaisugi",
+   "cat": "text",
+   "name": "かわいすぎ！",
+   "file": "text/kawaisugi.webp",
+   "kind": "text",
+   "w": 1034,
+   "h": 337,
+   "unit": 1034,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.42,
+   "tags": [
+    "hand"
+   ]
+  },
+  {
+   "id": "t_majiTenshi",
+   "cat": "text",
+   "name": "まぢ天使",
+   "file": "text/majiTenshi.webp",
+   "kind": "text",
+   "w": 775,
+   "h": 337,
+   "unit": 775,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "white3d"
+   ]
+  },
+  {
+   "id": "t_hime",
+   "cat": "text",
+   "name": "姫♡",
+   "file": "text/hime.webp",
+   "kind": "text",
+   "w": 460,
+   "h": 312,
+   "unit": 460,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.22,
+   "tags": [
+    "rhinestone"
+   ]
+  },
+  {
+   "id": "t_peace",
+   "cat": "text",
+   "name": "ぴーす！",
+   "file": "text/peace.webp",
+   "kind": "text",
+   "w": 683,
+   "h": 287,
+   "unit": 683,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "glitter"
+   ]
+  },
+  {
+   "id": "t_bff",
+   "cat": "text",
+   "name": "BFF",
+   "file": "text/bff.webp",
+   "kind": "text",
+   "w": 452,
+   "h": 287,
+   "unit": 452,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.28,
+   "tags": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "t_slay",
+   "cat": "text",
+   "name": "SLAY!",
+   "file": "text/slay.webp",
+   "kind": "text",
+   "w": 558,
+   "h": 264,
+   "unit": 558,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.4,
+   "tags": [
+    "puffy"
+   ]
+  },
+  {
+   "id": "t_y2kLove",
+   "cat": "text",
+   "name": "Y2K♡",
+   "file": "text/y2kLove.webp",
+   "kind": "text",
+   "w": 700,
+   "h": 341,
+   "unit": 700,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "y2k"
+   ]
+  },
+  {
+   "id": "t_loveChrome",
+   "cat": "text",
+   "name": "LOVE",
+   "file": "text/loveChrome.webp",
+   "kind": "text",
+   "w": 557,
+   "h": 287,
+   "unit": 557,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "chrome"
+   ]
+  },
+  {
+   "id": "t_omgPuffy",
+   "cat": "text",
+   "name": "OMG!",
+   "file": "text/omgPuffy.webp",
+   "kind": "text",
+   "w": 558,
+   "h": 297,
+   "unit": 558,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.33999999999999997,
+   "tags": [
+    "white3d"
+   ]
+  },
+  {
+   "id": "t_gal",
+   "cat": "text",
+   "name": "GAL",
+   "file": "text/gal.webp",
+   "kind": "text",
+   "w": 525,
+   "h": 277,
+   "unit": 525,
+   "box": [
+    0.9,
+    0.85
+   ],
+   "size": 0.28,
+   "tags": [
+    "glossy"
+   ]
+  },
+  {
+   "id": "h_daisuki",
+   "cat": "handwriting",
+   "name": "だいすき♡",
+   "file": "handwriting/daisuki.webp",
+   "kind": "handwriting",
+   "w": 692,
+   "h": 233,
+   "unit": 692,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.35500000000000004
+  },
+  {
+   "id": "h_zuttoIssho",
+   "cat": "handwriting",
+   "name": "ずっと一緒！",
+   "file": "handwriting/zuttoIssho.webp",
+   "kind": "handwriting",
+   "w": 806,
+   "h": 236,
+   "unit": 806,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.41000000000000003
+  },
+  {
+   "id": "h_saikyoCombi",
+   "cat": "handwriting",
+   "name": "最強コンビ",
+   "file": "handwriting/saikyoCombi.webp",
+   "kind": "handwriting",
+   "w": 682,
+   "h": 233,
+   "unit": 682,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.35500000000000004
+  },
+  {
+   "id": "h_majiKawaii",
+   "cat": "handwriting",
+   "name": "まぢかわいい",
+   "file": "handwriting/majiKawaii.webp",
+   "kind": "handwriting",
+   "w": 823,
+   "h": 235,
+   "unit": 823,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.41000000000000003
+  },
+  {
+   "id": "h_shinyu",
+   "cat": "handwriting",
+   "name": "親友しか勝たん",
+   "file": "handwriting/shinyu.webp",
+   "kind": "handwriting",
+   "w": 903,
+   "h": 231,
+   "unit": 903,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.46
+  },
+  {
+   "id": "h_moreta",
+   "cat": "handwriting",
+   "name": "今日も盛れた♡",
+   "file": "handwriting/moreta.webp",
+   "kind": "handwriting",
+   "w": 959,
+   "h": 243,
+   "unit": 959,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.46
+  },
+  {
+   "id": "h_loveYou",
+   "cat": "handwriting",
+   "name": "LOVE YOU",
+   "file": "handwriting/loveYou.webp",
+   "kind": "handwriting",
+   "w": 881,
+   "h": 238,
+   "unit": 881,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.46
+  },
+  {
+   "id": "h_bestDay",
+   "cat": "handwriting",
+   "name": "BEST DAY",
+   "file": "handwriting/bestDay.webp",
+   "kind": "handwriting",
+   "w": 624,
+   "h": 231,
+   "unit": 624,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.46
+  },
+  {
+   "id": "h_arigato",
+   "cat": "handwriting",
+   "name": "ありがと♡",
+   "file": "handwriting/arigato.webp",
+   "kind": "handwriting",
+   "w": 696,
+   "h": 239,
+   "unit": 696,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.35500000000000004
+  },
+  {
+   "id": "h_uchira",
+   "cat": "handwriting",
+   "name": "うちら♡",
+   "file": "handwriting/uchira.webp",
+   "kind": "handwriting",
+   "w": 523,
+   "h": 230,
+   "unit": 523,
+   "box": [
+    0.92,
+    0.8
+   ],
+   "size": 0.3
+  },
+  {
+   "id": "f_pinkLace",
+   "cat": "frames",
+   "name": "Pink lace",
+   "file": "frames/pinkLace.webp",
+   "kind": "frame",
+   "frame": "pinkLace",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_rhinestoneHeart",
+   "cat": "frames",
+   "name": "Rhinestone",
+   "file": "frames/rhinestoneHeart.webp",
+   "kind": "frame",
+   "frame": "rhinestoneHeart",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_roseRibbon",
+   "cat": "frames",
+   "name": "Rose & ribbon",
+   "file": "frames/roseRibbon.webp",
+   "kind": "frame",
+   "frame": "roseRibbon",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_silverGlitter",
+   "cat": "frames",
+   "name": "Silver glitter",
+   "file": "frames/silverGlitter.webp",
+   "kind": "frame",
+   "frame": "silverGlitter",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_gingham",
+   "cat": "frames",
+   "name": "Pink gingham",
+   "file": "frames/gingham.webp",
+   "kind": "frame",
+   "frame": "gingham",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_leopard",
+   "cat": "frames",
+   "name": "Leopard",
+   "file": "frames/leopard.webp",
+   "kind": "frame",
+   "frame": "leopard",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_angelWing",
+   "cat": "frames",
+   "name": "Angel wings",
+   "file": "frames/angelWing.webp",
+   "kind": "frame",
+   "frame": "angelWing",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_holo",
+   "cat": "frames",
+   "name": "Holo Y2K",
+   "file": "frames/holo.webp",
+   "kind": "frame",
+   "frame": "holo",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_blackPink",
+   "cat": "frames",
+   "name": "Black × pink",
+   "file": "frames/blackPink.webp",
+   "kind": "frame",
+   "frame": "blackPink",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_pearl",
+   "cat": "frames",
+   "name": "White pearl",
+   "file": "frames/pearl.webp",
+   "kind": "frame",
+   "frame": "pearl",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_heartChain",
+   "cat": "frames",
+   "name": "Heart chain",
+   "file": "frames/heartChain.webp",
+   "kind": "frame",
+   "frame": "heartChain",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_floral",
+   "cat": "frames",
+   "name": "Floral",
+   "file": "frames/floral.webp",
+   "kind": "frame",
+   "frame": "floral",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  },
+  {
+   "id": "f_ribbon",
+   "cat": "frames",
+   "name": "Satin ribbon",
+   "file": "frames/ribbon.webp",
+   "kind": "frame",
+   "frame": "ribbon",
+   "w": 300,
+   "h": 340,
+   "unit": 300,
+   "box": [
+    1,
+    1
+   ],
+   "size": 0
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+<!doctype html><html><body>
+<script type="module">
+import '/src/devfonts.ts';
+import { loadFonts } from '/src/engine/fonts.ts';
+import { buildAll } from '/src/assets-src/generate.ts';
+await loadFonts('ぴーす！かわいすぎ！まぢ天使姫ずっと一緒最強コンビまぢかわいい親友しか勝たん今日も盛れたありがと');
+await document.fonts.ready;
+window.built = await buildAll();
+window.done = true;
+</script></body></html>
